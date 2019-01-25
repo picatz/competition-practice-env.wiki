@@ -1,0 +1,36 @@
+# Connecting to Cloud Resources
+
+The purpose of this guide is to demonstrate how to connect to virtual machines in our competition environment through GCP.
+
+Requirements:<br>
+✔️  EMICH.EDU Email Address <br>
+✔️  Sign up for GCP <br>
+✔️  Internet Access <br>
+
+## 1. Navigate to Google Cloud Platform
+[Link to Google Cloud Console](https://console.cloud.google.com) <br>
+
+![Google cloud console google search](https://i.imgur.com/xJy1vXZl.png)
+
+## 2.  Log in and navigate to the "IASA" project.
+2.1 If you need to change your project, select the dropdown menu from the navigation bar at the top of the site.
+
+![Navigate to Projects](https://i.imgur.com/73ux7V0l.png)
+
+2.2 Select your team resource. 
+If you are not sure which team you belong to reach out to club officers and we'll let you know. <br>
+Team 1: "iasa-0001" <br>
+Team 2: "iasa-0010" <br>
+
+![Select the appropriate team iasa-0001 or iasa-0101](https://i.imgur.com/Nkvs7L0l.png)
+
+Fun Fact: The team names are in binary because iasa-1 and iasa-2 were already in use for a different project no longer in development.
+
+## 3. Navigate to Compute Engine
+![Compute Engine from Dashboard View](https://i.imgur.com/PEKXFBRl.png)
+
+This is where our vms live. Note that there are only a handful of vms at any one time.
+If these resources do not meet your needs, please reach out to a club officer to discussion options.
+Alternatively, you can spin up your own linux, windows, or other computing resources by following this guide from Google: https://cloud.google.com/compute/docs/quickstarts
+
+
