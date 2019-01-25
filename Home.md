@@ -1,0 +1,3 @@
+Welcome to the competition-practice-env wiki!
+
+We will use this space as a centralized location for competition practice and relevant how-to guides.
