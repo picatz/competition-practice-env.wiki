@@ -7,12 +7,12 @@ This guide will walk you through connecting to the CentOS virtual machine hosted
 
 **cd**  - change directory [learn more here] 
 
-**vim _file_** - edit a file with vim, a text editor [learn more here]
+**vim [**_file_**]** - edit a file with vim, a text editor [learn more here]
 
-**touch _file_** - create a file [learn more here]
+**touch [**_file_**]** - create a file [learn more here]
 
-**apt search _package_** - search the apt package manager for a specific package [learn more here]
+**apt search [**_package_**]** - search the apt package manager for a specific package [learn more here]
 
-**apt-get install _package_** - install a package [learn more here]
+**apt-get install [**_package_**]** - install a package [learn more here]
 
 
