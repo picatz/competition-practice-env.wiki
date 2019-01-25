@@ -8,7 +8,7 @@ Requirements:<br>
 ✔️  Internet Access <br>
 
 ## 1. Navigate to Google Cloud Platform
-[Link to Google Cloud Console](https://console.cloud.google.com) <br>
+**[Link to Google Cloud Console](https://console.cloud.google.com)** <br>
 
 ![Google cloud console google search](https://i.imgur.com/xJy1vXZl.png)
 
@@ -31,6 +31,6 @@ Fun Fact: The team names are in binary because iasa-1 and iasa-2 were already in
 
 This is where our vms live. Note that there are only a handful of vms at any one time.
 If these resources do not meet your needs, please reach out to a club officer to discussion options.
-Alternatively, you can spin up your own linux, windows, or other computing resources by following this guide from Google: https://cloud.google.com/compute/docs/quickstarts
+Alternatively, you can spin up your own linux, windows, or other computing resources by following this guide from Google: **https://cloud.google.com/compute/docs/quickstarts**
 
 
