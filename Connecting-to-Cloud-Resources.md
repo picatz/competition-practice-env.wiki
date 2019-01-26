@@ -3,9 +3,12 @@
 The purpose of this guide is to demonstrate how to connect to virtual machines in our competition environment through GCP.
 
 Requirements:<br>
-✔️ EMICH.EDU Email Address <br>
-✔️ Sign up for GCP <br>
-✔️ Internet Access <br>
+1. ✔️ You are an Eastern Michigan University Student with an `emich.edu` email address. <br>
+2. ✔️ You have signed up for GCP using your `emich.edu` email address. <br>
+3. ✔️ You have contacted an IASA Club Official to be added to a team. <br>
+4. ✔️ You are connected to the Internet. <br>
+
+If you need help with these requirements, reach out to an IASA official in person or through [emusec Slack](https://emusec.slack.com/).
 
 ## 1. Navigate to Google Cloud Platform
 **[Link to Google Cloud Console](https://console.cloud.google.com)** <br>
