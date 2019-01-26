@@ -4,6 +4,6 @@ We will use this space as a centralized location for competition practice and re
 
 ## Getting Started
 * [Connecting the Team Cloud Resources](https://github.com/picatz/competition-practice-env/wiki/Connecting-to-Cloud-Resources)
-* [Virtual Machine Basics](https://github.com/picatz/competition-practice-env/wiki/Connecting-to-the-CentOS-Box)
+* [Virtual Machine Basics](https://github.com/picatz/competition-practice-env/wiki/Virtual-Machine-Basics)
 * [Useful Resources](https://github.com/picatz/competition-practice-env/wiki/Useful-Resources)
 
