@@ -28,7 +28,7 @@ Fun Fact: The team names are in binary because iasa-1 and iasa-2 were already in
 
 ## 3. Navigate to Compute Engine
 ![Compute Engine from Dashboard View](https://i.imgur.com/PEKXFBRl.png)
-
+![Compute Engine Virtual Machine View](https://i.imgur.com/XYfI9md.png)
 You can access the virtual machines from Compute Engine. Note that there are only a handful of vms at any one time.
 If these resources do not meet your needs, please reach out to a club officer to discussion options.<br><br>
 Alternatively, you can spin up your own linux, windows, or other computing resources by following this guide from Google: **https://cloud.google.com/compute/docs/quickstarts**
