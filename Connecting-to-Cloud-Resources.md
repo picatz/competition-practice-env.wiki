@@ -44,4 +44,4 @@ For additional help reach out to an IASA official in person or through [emusec S
 
 ***
 
-[Return to home wiki](https://github.com/picatz/competition-practice-env/wiki)
+[Return to home wiki](https://github.com/picatz/competition-practice-env/wiki/Information-Assurance-Student-Association-Wiki)
