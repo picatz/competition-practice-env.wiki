@@ -104,4 +104,4 @@ DigitalOcean recommends, "If you are using package management commands inside a 
 
 ***
 
-[Return to Wiki Home](https://github.com/picatz/competition-practice-env/wiki/Information-Assurance-Student-Association-Wiki/_edit)
+[Return to Wiki Home](https://github.com/picatz/competition-practice-env/wiki/Information-Assurance-Student-Association-Wiki)
