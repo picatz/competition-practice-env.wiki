@@ -28,9 +28,11 @@ Fun Fact: The team names are in binary because iasa-1 and iasa-2 were already in
 
 ## 3. Navigate to Compute Engine
 From the team dashboard view use the left-hand navigation panel to travel to Compute Engine services, shown below.
+
 ![Compute Engine from Dashboard View](https://i.imgur.com/PEKXFBRl.png)
 
 Once selected, you'll be directed to the virtual machine services page. You'll be able to SSH or RDP into the appropriate machine from here by selecting the connection button, highlighted below.
+
 ![Compute Engine Virtual Machine View](https://i.imgur.com/XYfI9md.png)
 
 You can access the virtual machines from Compute Engine. Note that there are only a handful of vms at any one time.
