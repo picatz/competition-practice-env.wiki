@@ -102,3 +102,6 @@ If you would like to remove a package from the virtual machine use the following
 
 DigitalOcean recommends, "If you are using package management commands inside a script or a shell pipeline, it's a good idea to stick with `apt-get` and `apt-cache`.".
 
+***
+
+[Return to Wiki Home](https://github.com/picatz/competition-practice-env/wiki/Information-Assurance-Student-Association-Wiki/_edit)
