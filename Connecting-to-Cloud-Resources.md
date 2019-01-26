@@ -38,3 +38,7 @@ If these resources do not meet your needs, please reach out to a club officer to
 Alternatively, you can spin up your own linux, windows, or other computing resources by following this guide from Google: **https://cloud.google.com/compute/docs/quickstarts**
 
 
+***
+
+
+_![Return to home wiki](https://github.com/picatz/competition-practice-env/wiki)_
