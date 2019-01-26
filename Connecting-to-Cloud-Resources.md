@@ -3,9 +3,9 @@
 The purpose of this guide is to demonstrate how to connect to virtual machines in our competition environment through GCP.
 
 Requirements:<br>
-✔️  EMICH.EDU Email Address <br>
-✔️  Sign up for GCP <br>
-✔️  Internet Access <br>
+✔️ - EMICH.EDU Email Address <br>
+✔️ - Sign up for GCP <br>
+✔️ - Internet Access <br>
 
 ## 1. Navigate to Google Cloud Platform
 **[Link to Google Cloud Console](https://console.cloud.google.com)** <br>
