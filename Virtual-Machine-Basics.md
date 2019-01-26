@@ -14,7 +14,7 @@ Once you SSH or RDP into the appropriate resource you use *bash* commands to nav
 |**vim [** _file_ **]** | edit a file with vim, a text editor [learn more here] |
 
 ## Installing packages
-Sometimes you need tools that are not yet installed on the box. Linux operating systems come with package managers that help manage and track software package installation, configuration, upgrades, and removals.
+Sometimes you need tools that are not yet installed on the box. Linux operating systems come with package managers that help manage and track software package installation, configuration, upgrades, and removals. Examples of common packages include vsftpd for ftp services, nginx for https/http services, nmap for scanning services, sshd for ssh services, etc.
 
 Different operating systems use different package managers:
 
