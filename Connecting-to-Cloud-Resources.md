@@ -8,8 +8,6 @@ Requirements:<br>
 3. ✔️ You have contacted an IASA Club Official to be added to a team. <br>
 4. ✔️ You are connected to the Internet. <br>
 
-If you need help with reach out to an IASA official in person or through [emusec Slack](https://emusec.slack.com/).
-
 ## 1. Navigate to Google Cloud Platform
 **[Link to Google Cloud Console](https://console.cloud.google.com)** <br>
 
@@ -41,6 +39,8 @@ Once selected, you'll be directed to the virtual machine services page. You'll b
 You can access the virtual machines from Compute Engine. Note that there are only a handful of vms at any one time.
 If these resources do not meet your needs, please reach out to a club officer to discussion options.<br><br>
 Alternatively, you can spin up your own linux, windows, or other computing resources by following this guide from Google: **https://cloud.google.com/compute/docs/quickstarts**
+
+If you need help with reach out to an IASA official in person or through [emusec Slack](https://emusec.slack.com/).
 
 ***
 
