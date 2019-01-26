@@ -1,1 +1,1 @@
-[Return to home wiki](https://github.com/picatz/competition-practice-env/wiki)
+[Return to Home Wiki](https://github.com/picatz/competition-practice-env/wiki)
