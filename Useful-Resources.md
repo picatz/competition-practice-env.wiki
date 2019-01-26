@@ -1,4 +1,4 @@
-Here is a collection of useful resource to help you get familiar with useful concepts: <br>
+Here is a collection of resources to help you get familiar with useful concepts: <br>
 
 ### Package Managers <br>
 If you're not sure what a package manager does [read this guide from DigitalOcean](https://www.digitalocean.com/community/tutorials/package-management-basics-apt-yum-dnf-pkg). <br>
