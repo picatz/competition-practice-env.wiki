@@ -13,10 +13,9 @@ Once you SSH or RDP into the appropriate resource you use bash commands to navig
 |**touch [** _file_ **]** | create a file |
 |**vim [** _file_ **]** | edit a file with vim, a text editor |
 
+We've collected some resources to get you started if you're not familiar with the command line yet:
 [Learn about the Command Line using Codecademy](https://www.codecademy.com/courses/learn-the-command-line/lessons/environment/exercises/bash-profile)
-
 [GitHub Guide](https://github.com/Idnan/bash-guide)
-
 [Learn How to Use Vim](https://www.engadget.com/2012/07/10/vim-how-to/)
 [Vim Adventures: A Vim Tutorial Game](https://vim-adventures.com/)
 
