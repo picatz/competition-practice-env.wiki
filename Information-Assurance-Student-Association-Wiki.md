@@ -1,6 +1,7 @@
-Welcome to the competition-practice-env wiki!
+# *Information Assurance Student Association* Wiki Home
+Welcome to the IASA competition-practice-env wiki!
 
-We will use this space as a centralized location for competition practice and relevant how-to guides.
+We will use this space as a centralized location to support competition practice and post relevant how-to guides.
 
 ## Getting Started
 * [Connecting the Team Cloud Resources](https://github.com/picatz/competition-practice-env/wiki/Connecting-to-Cloud-Resources)
