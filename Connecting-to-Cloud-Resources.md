@@ -40,7 +40,7 @@ You can access the virtual machines from Compute Engine. Note that there are onl
 If these resources do not meet your needs, please reach out to a club officer to discussion options.<br><br>
 Alternatively, you can spin up your own linux, windows, or other computing resources by following this guide from Google: **https://cloud.google.com/compute/docs/quickstarts**
 
-If you need help with reach out to an IASA official in person or through [emusec Slack](https://emusec.slack.com/).
+For additional help reach out to an IASA official in person or through [emusec Slack](https://emusec.slack.com/).
 
 ***
 
