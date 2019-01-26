@@ -36,9 +36,3 @@ Once selected, you'll be directed to the virtual machine services page. You'll b
 You can access the virtual machines from Compute Engine. Note that there are only a handful of vms at any one time.
 If these resources do not meet your needs, please reach out to a club officer to discussion options.<br><br>
 Alternatively, you can spin up your own linux, windows, or other computing resources by following this guide from Google: **https://cloud.google.com/compute/docs/quickstarts**
-
-
-***
-
-
-![_Return to home wiki_](https://github.com/picatz/competition-practice-env/wiki)
