@@ -30,7 +30,7 @@ Fun Fact: The team names are in binary because iasa-1 and iasa-2 were already in
 ![Compute Engine from Dashboard View](https://i.imgur.com/PEKXFBRl.png)
 
 This is where our vms live. Note that there are only a handful of vms at any one time.
-If these resources do not meet your needs, please reach out to a club officer to discussion options.
+If these resources do not meet your needs, please reach out to a club officer to discussion options.<br><br>
 Alternatively, you can spin up your own linux, windows, or other computing resources by following this guide from Google: **https://cloud.google.com/compute/docs/quickstarts**
 
 
