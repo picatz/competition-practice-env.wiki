@@ -19,7 +19,7 @@ We've collected some resources to get you started if you're not familiar with th
 [Learn How to Use Vim](https://www.engadget.com/2012/07/10/vim-how-to/) <br>
 [Vim Adventures: A Vim Tutorial Game](https://vim-adventures.com/)
 
-## Installing packages
+## Package Managers
 Sometimes you need tools that are not yet installed on the box. Linux operating systems come with package managers that help manage and track software package installation, configuration, upgrades, and removals. Examples of common packages include vsftpd for ftp services, nginx for https/http services, nmap for scanning services, sshd for ssh services, etc.
 
 Check out [**_Package Management Basics: apt, yum, dnf, pkg_** from DigitalOcean](https://www.digitalocean.com/community/tutorials/package-management-basics-apt-yum-dnf-pkg) to learn more.
@@ -32,6 +32,7 @@ Different operating systems use different package managers:
 | Debian | apt, apt-cache, apt-get, dpkg |
 | CentOS | yum |
 
+### Upgrading package lists
 Its a good idea to update package lists after installing a new operating system, and before installing new services to check for the latest versions of software packages.
 
 | OPERATING SYSTEM | UPDATE PACKAGE LISTS COMMAND |
@@ -40,6 +41,7 @@ Its a good idea to update package lists after installing a new operating system,
 | CentOS | sudo yum check-update |
 | Fedora | dnf check-update |
 
+### Update installed packages
 Next, we'll update already installed packages on the machine is up to date. 
 
 | OPERATING SYSTEM | UPGRADE PACKAGE LISTS COMMAND |
@@ -48,6 +50,8 @@ Next, we'll update already installed packages on the machine is up to date.
 | CentOS | sudo yum upgrade |
 | Fedora | dnf upgrade |
 
+
+### Search for an official package
 If you'd like to search for a specific package use these commands.
 
 | OPERATING SYSTEM | COMMAND |
@@ -55,6 +59,7 @@ If you'd like to search for a specific package use these commands.
 | Debian / Ubuntu| apt search search_string |
 | CentOS | yum search search_string |
 
+### Learn more about an official package
 Sometimes, you'll want to know more about a package before installing by retrieving details from the package manager.
 
 | OPERATING SYSTEM | COMMAND |
@@ -63,6 +68,7 @@ Sometimes, you'll want to know more about a package before installing by retriev
 | CentOS | yum info package |
 |  | yum deplist package |
 
+### Install an official package
 Once you'e found the right package, you can install it, as well as any other dependencies. Dependencies are additional packages required for a software package to run.
 
 | OPERATING SYSTEM | COMMAND |
@@ -70,6 +76,7 @@ Once you'e found the right package, you can install it, as well as any other dep
 | Debian / Ubuntu | sudo apt-get install package | 
 | CentOS | sudo yum install package |
 
+### Install the unofficial package manager
 You'll find that sometimes the package manager doesn't have the software you are looking for officially packaged, but the vendor or the developer has is available for download elsewhere. You can use `curl` or the web browser to download them to the virtual machine's local filesystem and then use the package manager to install the software package.
 
 | OPERATING SYSTEM | COMMAND | NOTES |
@@ -78,6 +85,7 @@ You'll find that sometimes the package manager doesn't have the software you are
 |  | sudo apt-get install -y gdebi && sudo gdebi package.deb | Installs and uses `gdebi` to install `package.deb` and retrieve any missing dependencies. |
 | CentOS | sudo yum install package.rpm | |
 
+### Uninstall an official package
 If you would like to remove a package from the virtual machine use the following commands.
 
 | OPERATING SYSTEM | COMMAND | NOTES |
