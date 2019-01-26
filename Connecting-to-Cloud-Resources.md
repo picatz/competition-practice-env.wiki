@@ -41,4 +41,4 @@ Alternatively, you can spin up your own linux, windows, or other computing resou
 ***
 
 
-_![Return to home wiki](https://github.com/picatz/competition-practice-env/wiki)_
+![_Return to home wiki_](https://github.com/picatz/competition-practice-env/wiki)
