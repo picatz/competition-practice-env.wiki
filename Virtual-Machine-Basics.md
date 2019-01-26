@@ -1,7 +1,9 @@
-Note: If you don't know how to get to the GCP Compute Engine page read the wiki on [getting connected to cloud resources](https://github.com/picatz/competition-practice-env/wiki/Connecting-to-Cloud-Resources) before continuing here.
-
 ## Connecting to the Boxes
 This guide will walk you through connecting to the virtual machines hosted on your respective team infrastructure and give you some basic navigation techniques to help you navigate and configure the virtual machine environments.
+
+Note: If you don't know how to get to the GCP Compute Engine page read the wiki on [getting connected to cloud resources](https://github.com/picatz/competition-practice-env/wiki/Connecting-to-Cloud-Resources) before continuing here.
+
+Once you SSH or RDP into the appropriate resource you use *bash* commands to navigate Linux systems in a bash shell or use a version of MS-DOS in Windows cmd prompt and/or PowerShell in a PowerShell command shell.
 
 ## Common Bash Commands
 | COMMAND | DESCRIPTION|
