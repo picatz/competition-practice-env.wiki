@@ -8,7 +8,7 @@ Requirements:<br>
 3. ✔️ You have contacted an IASA Club Official to be added to a team. <br>
 4. ✔️ You are connected to the Internet. <br>
 
-If you need help with these requirements, reach out to an IASA official in person or through [emusec Slack](https://emusec.slack.com/).
+If you need help with reach out to an IASA official in person or through [emusec Slack](https://emusec.slack.com/).
 
 ## 1. Navigate to Google Cloud Platform
 **[Link to Google Cloud Console](https://console.cloud.google.com)** <br>
