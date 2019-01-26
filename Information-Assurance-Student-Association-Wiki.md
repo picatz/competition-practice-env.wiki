@@ -1,4 +1,4 @@
-# *Information Assurance Student Association* Wiki Home
+#IASA Wiki Home
 Welcome to the IASA competition-practice-env wiki!
 
 We will use this space as a centralized location to support competition practice and post relevant how-to guides.
